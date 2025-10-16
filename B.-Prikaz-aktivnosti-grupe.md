@@ -30,6 +30,7 @@ U ovom dijelu potrebno je redovito osvje탑avati dnevnik sastajanja/tjedni izvje�
 
 # Tablica aktivnosti
 **Kontinuirano osvje탑avanje**
+
 Napomena: Doprinose u aktivnostima treba navesti u satima po 훾lanovima grupe po aktivnosti. Potrebno je navesti koliko je sati koja osoba ulo탑ila u pojedinu komponentu, mo탑ete oblikovati tablicu ili ispisati za svaku osobu.
 * Upravljanje projektom
 * Opis projektnog zadatka

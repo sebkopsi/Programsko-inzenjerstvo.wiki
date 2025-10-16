@@ -1,14 +1,7 @@
->Dobrodošli na Programsko-inzenjerstvo wiki!
->
->U nastavku se nalazi predložak dokumentacije pisane u Wiki.`
->
->Izmijenite predložak tako da odgovara vašim zadacima. Napomen: Važno je da svi formalni elementi predloška ostanu prisutni. Time osiguravamo dosljednost u prezentaciji i ocjenjivanju svih timova, a ujedno i lakše praćenje napretka.
-
-
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
-### Tim: L-A-6.4
-### Ime tima: Cooking Flamingoz
-### Nastavnik: Vlado Sruk
+[Tim: L-A-6.4](https://github.com/sebkopsi/Programsko-inzenjerstvo/wiki)
+Ime tima: Cooking Flamingoz
+Nastavnik: Vlado Sruk

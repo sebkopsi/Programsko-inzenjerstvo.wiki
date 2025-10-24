@@ -10,7 +10,7 @@ U ovom dijelu potrebno je redovito osvjeÅ¾avati dnevnik sastajanja/tjedni izvjeÅ
 * Teme sastanka: objasniti tehnologije i raspodjela duznosti
 
 > * Tehnologije, 2 Monolith-a i File Server
-> > * Frontend: Reactuter Ro sa Vite
+> > * Frontend: React Router Vite
 > > * Backend: Spring Boot
 > > * Baze: PostgreSQL i Redis za notifikacije
 > * Raspodjela interesa:

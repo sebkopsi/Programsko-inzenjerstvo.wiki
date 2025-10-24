@@ -26,12 +26,12 @@ U ovom dijelu potrebno je redovito osvjeÅ¾avati dnevnik sastajanja/tjedni izvjeÅ
 * Teme sastanka: Definirate funkcionalnosti
 
 > 1 korisnicki racun za sve uloge
-> > korisnik moze postati instruktor kroz zasebnu formu
-> > svi su na pocetku polaznik
-> > admin ima pristup odvojenoj stranici npr /admin , gdje moze gledati analitiku i dobivati notifikacije o reports
-> > admin mora odobriti svaki tecaj prije nego sto je javno dostupan
-> > admin mora odobriti zahtjev da korisnik postane instruktor, onda ce tek moci raditi tecajeve koji su privatni. Tablica tecaj mora imati stupac "isPublished" ili "isVerified"
-> > admin approva svaku promjenu nakon inicijalne verifikacije (sprema se u tablici promjena)
+> > * korisnik moze postati instruktor kroz zasebnu formu
+> > * svi su na pocetku polaznik
+> > * admin ima pristup odvojenoj stranici npr /admin , gdje moze gledati analitiku i dobivati notifikacije o reports
+> > * admin mora odobriti svaki tecaj prije nego sto je javno dostupan
+> > * admin mora odobriti zahtjev da korisnik postane instruktor, onda ce tek moci raditi tecajeve koji su privatni. Tablica tecaj mora imati stupac "isPublished" ili "isVerified"
+> > * admin approva svaku promjenu nakon inicijalne verifikacije (sprema se u tablici promjena)
 > > korisnik moze vidjeti do odredene razine tecajeve bez korisnickog racuna.
 > > korisnik ima biljeske po lekciji, gdje moze zapisati note za lekciju, i onda moze vidjeti sve biljeske u postavkama za svaku lekciju.
 > > sastojci odvojena tablica

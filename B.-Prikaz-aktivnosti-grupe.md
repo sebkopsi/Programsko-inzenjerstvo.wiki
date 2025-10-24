@@ -5,23 +5,40 @@ TO DO
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku. Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjednih sastanaka.
 
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
+* Datum: : 10. listopadte 2025.
+* Prisustvovali: Svi (napisati imena kasnije)
+* Teme sastanka: objasniti tehnologije i raspodjela duznosti
 
-> * opis prve teme npr.
-> > * LOŠE dogovor načina komunikacije
-> > * BOLJE uspostavljena Discord grupa svih članova i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * Tehnologije:
+> > Frontend: React sa Vite
+> > Backend: Spring Boot
+> > Baze: PostgreSQL i Redis za notifikacije
+> * Raspodjela interesa:
+> > DB: Antonio
+> > Design: Vedran, 
+> > Frontend: Vedran, Leona, Karlo 
+> > Backend: Filip, Tin, Seb
+> > Devops:  Seb (setting up server and stuff)
 
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
+* Datum: 20. listopada 2025.
+* Prisustvovali: svi
+* Teme sastanka: Definirate funkcionalnosti
 
-> * opis prve teme
-> * opis druge teme
+> 1 korisnicki racun za sve uloge
+> > korisnik moze postati instruktor kroz zasebnu formu
+> > svi su na pocetku polaznik
+> > admin ima pristup odvojenoj stranici npr /admin , gdje moze gledati analitiku i dobivati notifikacije o reports
+> > admin mora odobriti svaki tecaj prije nego sto je javno dostupan
+> > admin mora odobriti zahtjev da korisnik postane instruktor, onda ce tek moci raditi tecajeve koji su privatni. Tablica tecaj mora imati stupac "isPublished" ili "isVerified"
+> > admin approva svaku promjenu nakon inicijalne verifikacije (sprema se u tablici promjena)
+> > korisnik moze vidjeti do odredene razine tecajeve bez korisnickog racuna.
+> > korisnik ima biljeske po lekciji, gdje moze zapisati note za lekciju, i onda moze vidjeti sve biljeske u postavkama za svaku lekciju.
+> > sastojci odvojena tablica
+> > lekcija moze imati video link ili upload
+> > pratimo uploads preko tablice materijala za svaku lekciju
+> > zadatka ili kviz, radimo nesto poput google forms,
+> > komentari su top-level, QnA su komentari na koji samo instruktori mogu odgovarati i postavljeni su iznad komentara
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz

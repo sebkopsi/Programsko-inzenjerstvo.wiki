@@ -9,16 +9,16 @@ U ovom dijelu potrebno je redovito osvjeÅ¾avati dnevnik sastajanja/tjedni izvjeÅ
 * Prisustvovali: Svi (napisati imena kasnije)
 * Teme sastanka: objasniti tehnologije i raspodjela duznosti
 
-> * Tehnologije:
-> > Frontend: React sa Vite
-> > Backend: Spring Boot
-> > Baze: PostgreSQL i Redis za notifikacije
+> * Tehnologije, 2 Monolith-a i File Server
+> > * Frontend: Reactuter Ro sa Vite
+> > * Backend: Spring Boot
+> > * Baze: PostgreSQL i Redis za notifikacije
 > * Raspodjela interesa:
-> > DB: Antonio
-> > Design: Vedran, 
-> > Frontend: Vedran, Leona, Karlo 
-> > Backend: Filip, Tin, Seb
-> > Devops:  Seb (setting up server and stuff)
+> > * DB: Antonio
+> > * Design: Vedran, 
+> > * Frontend: Vedran, Leona, Karlo 
+> > * Backend: Filip, Tin, Seb
+> > * Devops:  Seb (setting up server and stuff)
 
 2. sastanak
 * Datum: 20. listopada 2025.
@@ -32,13 +32,13 @@ U ovom dijelu potrebno je redovito osvjeÅ¾avati dnevnik sastajanja/tjedni izvjeÅ
 > > * admin mora odobriti svaki tecaj prije nego sto je javno dostupan
 > > * admin mora odobriti zahtjev da korisnik postane instruktor, onda ce tek moci raditi tecajeve koji su privatni. Tablica tecaj mora imati stupac "isPublished" ili "isVerified"
 > > * admin approva svaku promjenu nakon inicijalne verifikacije (sprema se u tablici promjena)
-> > korisnik moze vidjeti do odredene razine tecajeve bez korisnickog racuna.
-> > korisnik ima biljeske po lekciji, gdje moze zapisati note za lekciju, i onda moze vidjeti sve biljeske u postavkama za svaku lekciju.
-> > sastojci odvojena tablica
-> > lekcija moze imati video link ili upload
-> > pratimo uploads preko tablice materijala za svaku lekciju
-> > zadatka ili kviz, radimo nesto poput google forms,
-> > komentari su top-level, QnA su komentari na koji samo instruktori mogu odgovarati i postavljeni su iznad komentara
+> > * korisnik moze vidjeti do odredene razine tecajeve bez korisnickog racuna.
+> > * korisnik ima biljeske po lekciji, gdje moze zapisati note za lekciju, i onda moze vidjeti sve biljeske u postavkama za svaku lekciju.
+> > * sastojci odvojena tablica
+> > * lekcija moze imati video link ili upload
+> > * pratimo uploads preko tablice materijala za svaku lekciju
+> > * zadatka ili kviz, radimo nesto poput google forms,
+> > * komentari su top-level, QnA su komentari na koji samo instruktori mogu odgovarati i postavljeni su iznad komentara
 
 # Plan rada
 > TabliÄni/Gantt/Kanban prikaz

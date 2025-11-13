@@ -40,41 +40,41 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvje�
 > > * zadatka ili kviz, radimo nesto poput google forms,
 > > * komentari su top-level, QnA su komentari na koji samo instruktori mogu odgovarati i postavljeni su iznad komentara
 
+3. sastanak
+* Datum: 10.11.2025
+* Prisustvovali: svi
+* Tema: dati savjete oko CSS-a i pravila UX/UI dizajna
+
 # Plan rada
-> Tablični/Gantt/Kanban prikaz
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima TODO: primjer
+2. tjedan - dogovor tehnoligija i sustava
+3. tjedan - proucavanje tehnologija
+4. tjedan - implementacija
+5. tjedan - implementacija 
 
 # Tablica aktivnosti
 **Kontinuirano osvježavanje**
 
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
+* Upravljanje projektom: Sebastijan continouse 
+* Opis projektnog zadatka: Sebastijan
+* Funkcionalni zahtjevi: Sebastijan
 * Opis pojedinih obrazaca
 * Dijagram obrazaca
 * Sekvencijski dijagrami
 * Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
+* Arhitektura i dizajn sustava: Sebastijan 5h
+* Baza podataka: 
+* Dijagram razreda: Sebastijan 20m
 * Dijagram stanja
 * Dijagram aktivnosti
 * Dijagram komponenti
-* Korištene tehnologije i alati
+* Korištene tehnologije i alati: Sebastijan
 * Ispitivanje programskog rješenja
 * Dijagram razmještaja
 * Upute za puštanje u pogon
 * Dnevnik sastajanja
 * Zaključak i budući rad
 * Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
 
 # Dijagram pregleda promjena
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.

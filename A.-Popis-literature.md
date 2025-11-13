@@ -6,3 +6,5 @@ Kontinuirano osvježavanje Popisati sve reference i literaturu koja je pomogla p
 4. I. Marsic, Software engineering book“, Department of Electrical and Computer Engineering, Rutgers University, [http://www.ece.rutgers.edu/˜marsic/](http://www.ece.rutgers.edu/%CB%9Cmarsic/) books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
+7. Frid, Nikolina. Modeliranje programske potpore UML dijagramima. Priručnik. Fakultet elektrotehnike i računarstva, Sveučilište u Zagrebu, 2024. Dostupno na: https://repozitorij.fer.unizg.hr/object/fer:12936
+ (URN: urn:nbn:hr:168:520767)
